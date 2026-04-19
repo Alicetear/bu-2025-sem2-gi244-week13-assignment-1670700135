@@ -149,7 +149,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   spawnPoint: {fileID: 1183671265}
-  obstaclePrefab: {fileID: 8872066452297259089, guid: ea64f003a1d29fc4bac7b8e72247c4ad, type: 3}
 --- !u!4 &132895512
 Transform:
   m_ObjectHideFlags: 0
@@ -522,6 +521,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MoveLeft
   speed: 10
+  obstacleType: 0
 --- !u!65 &835818924
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -836,6 +836,10 @@ PrefabInstance:
       propertyPath: speed
       value: 10
       objectReference: {fileID: 0}
+    - target: {fileID: 1893900653794064249, guid: ea64f003a1d29fc4bac7b8e72247c4ad, type: 3}
+      propertyPath: obstacleType
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5714885907454197809, guid: ea64f003a1d29fc4bac7b8e72247c4ad, type: 3}
       propertyPath: m_LocalPosition.x
       value: 14
@@ -879,6 +883,10 @@ PrefabInstance:
     - target: {fileID: 8872066452297259089, guid: ea64f003a1d29fc4bac7b8e72247c4ad, type: 3}
       propertyPath: m_Name
       value: Obstacle-01
+      objectReference: {fileID: 0}
+    - target: {fileID: 8872066452297259089, guid: ea64f003a1d29fc4bac7b8e72247c4ad, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
